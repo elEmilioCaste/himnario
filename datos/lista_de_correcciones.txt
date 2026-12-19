@@ -1,0 +1,496 @@
+# id|old|new|kind   (kind r = error de OCR, o = ortografía del original)
+# id: número de himno, Cn = corito, W = palabra completa en todo el libro
+W|Espiritu|Espíritu|r
+W|espiritu|espíritu|r
+W|Alli|Allí|r
+W|alli|allí|r
+W|Asi|Así|r
+W|asi|así|r
+W|Talvez|Tal vez|o
+W|cantico|cántico|o
+W|Capitulo|Capítulo|o
+W|creido|creído|r
+W|Mesias|Mesías|r
+W|dadiva|dádiva|o
+W|jubilo|júbilo|o
+W|oidos|oídos|r
+W|oido|oído|r
+W|oir|oír|r
+W|Limpiame|Límpiame|r
+W|Bautizame|Bautízame|r
+W|llevame|llévame|r
+W|permiteme|permíteme|r
+W|Decidete|Decídete|r
+W|conoci|conocí|r
+W|Pedi|Pedí|r
+W|pedi|pedí|r
+W|recibi|recibí|r
+W|senti|sentí|r
+W|crei|creí|r
+W|Clarin|Clarín|r
+W|mio|mío|r
+W|Mio|Mío|r
+W|mia|mía|r
+W|dia|día|r
+W|decia|decía|r
+W|habia|había|r
+W|dormia|dormía|r
+W|convencia|convencía|r
+W|tenia|tenía|r
+W|Recibelo|Recíbelo|r
+W|visitanos|visítanos|r
+W|Visitanos|Visítanos|r
+W|quitanos|quítanos|r
+W|Enviame|Envíame|r
+W|Librame|Líbrame|r
+W|digame|dígame|r
+W|Simbolo|Símbolo|r
+W|simbolo|símbolo|r
+W|Cimbalo|Címbalo|r
+W|vacio|vacío|r
+W|fulgida|fúlgida|o
+W|Getsemani|Getsemaní|r
+W|aqui|aquí|r
+W|Jehova|Jehová|r
+W|Arrepentios|Arrepentíos|r
+W|Vestios|Vestíos|r
+W|limpida|límpida|r
+W|guies|guíes|r
+W|sinigual|sin igual|o
+W|ati|a ti|r
+W|reboza|rebosa|o
+W|cuidad|ciudad|o
+1|Si estas enfermo|Si estás enfermo|o
+2|mi Salvado,|mi Salvador,|o
+2|para mi lo del mundo|para mí lo del mundo|r
+3|¡Oh Cuan Precioso|¡Oh Cuán Precioso|o
+3|¡Oh cuan precioso|¡Oh cuán precioso|o
+4|me salvó, —.|me salvó,|r
+5|hallara el fundamento|hallará el fundamento|o
+5|el es Dios, la plenitud|él es Dios, la plenitud|o
+6|mis manchas Limpio.|mis manchas limpió.|o
+7|Cristo se arrodillo|Cristo se arrodilló|o
+7|Cuando oro bajo|Cuando oró bajo|o
+7|El clamo bajo|Él clamó bajo|o
+7|le conforto;|le confortó;|o
+7|mis culpas el llevó|mis culpas él llevó|o
+8|Cristo es a senda|Cristo es la senda|o
+8|amistades u todos|amistades y todos|o
+8|al ciclo me llamo|al cielo me llamó|r
+9|Has que en mi alma|Haz que en mi alma|o
+10|paz a voz|paz a vos|o
+11|Firmes y delante|Firmes y adelante|o
+11|nuestra adalid|nuestro adalid|o
+11|lleno de vapor|lleno de pavor|o
+11|pueden parecer|pueden perecer|o
+13|Más su amor no fue apagado|Mas su amor no fue apagado|o
+14|Es fu deber|Es tu deber|r
+15|Cristo nuestro jefe no lleva|Cristo nuestro jefe nos lleva|o
+15|Más le seguiremos fiel|Mas le seguiremos fiel|o
+16|que él Señor habló|que el Señor habló|o
+16|¡Por qué pues, tus pecados|¿Por qué pues, tus pecados|r
+17|¡Oh! Cuan grata|¡Oh! Cuán grata|o
+18|la unción de o alto|la unción de lo alto|o
+18|Cuan Grande Potencia|Cuán Grande Potencia|o
+18|Que glorioso ese día|Qué glorioso ese día|o
+19|De mi, Jesucristo|De mí, Jesucristo|r
+19|Me llevara salvo|Me llevará salvo|o
+19|una cosa no hecha de manos|una casa no hecha de manos|o
+21|cuantas veces tuve|cuántas veces tuve|o
+21|Y cuantos vienes recibí|Y cuántos bienes recibí|o
+22|S1 nadie|Si nadie|r
+22|El trajo cual paloma|Él trajo cual paloma|o
+23|De estos pruebas|De estas pruebas|o
+23|Sólo en El confió yo|Sólo en Él confío yo|o
+25|¡Qué bellas son, que bellas son!|¡Qué bellas son, qué bellas son!|o
+25|Que bellas son, que bellas son|Qué bellas son, qué bellas son|o
+25|“Que bellas son, que bellas son, bellas|“Qué bellas son, qué bellas son, bellas|o
+26|Que dulce es tu nombre|Qué dulce es tu nombre|o
+26|Que dulce es tu Nombre|Qué dulce es tu Nombre|o
+26|Misa ojos puestos hacía el cielo|Mis ojos puestos hacia el cielo|o
+26|tu grade poder|tu grande poder|o
+26|Tu senda para mi es|Tu senda para mí es|r
+27|nuca entra, nuca jamás|nunca entra, nunca jamás|o
+27|Ver a Jesús él Salvador y con el morar|Ver a Jesús el Salvador y con él morar|o
+28|En Isajas|En Isaías|r
+28|En came El es|En carne Él es|r
+28|manifestado en care|manifestado en carne|r
+29|Donde Cristo mando predicar|Donde Cristo mandó predicar|o
+31|Á consolarte|A consolarte|r
+32|¿Saber quieres porque vivo|¿Saber quieres por qué vivo|o
+32|Dios me perdono en su amor|Dios me perdonó en su amor|o
+32|En el hallo paz|En él hallo paz|o
+33|de adanes sin duda|de afanes sin duda|o
+33|¡Sabéis cuanto se sufre! ¡Sabéis cuando se llora!|¡Sabéis cuánto se sufre! ¡Sabéis cuánto se llora!|o
+35|justicia e verdad|justicia y verdad|o
+35|Y se hallé en el libro|Y se halle en el libro|o
+36|mi alma ya salvo|mi alma ya salvó|o
+36|con su sangre ya lavo|con su sangre ya lavó|o
+36|les brindaran las promesas|les brindarán las promesas|o
+36|Par eso ya le canto|Por eso ya le canto|r
+36|que me enseño el sendero|que me enseñó el sendero|o
+36|El cual me llevara|El cual me llevará|o
+37|Las puertas se cerraran|Las puertas se cerrarán|o
+38|Y en el debéis|Y en él debéis|o
+38|Y el pondrá su|Y él pondrá su|o
+39|51 tu copa|Si tu copa|r
+42|Vena ÉL, ven a Él,|Ven a Él, ven a Él,|r
+42|en Jesús hallaras|en Jesús hallarás|o
+42|que huyo del redil|que huyó del redil|o
+43|Etema roca|Eterna roca|r
+44|“Ven trae tu cruz y sigueme””,|“Ven, trae tu cruz y sígueme”,|o
+44|Y alli a un extraño|Y allí a un extraño|o
+44|Clame al Señor Jesús y El me hablo,|Clamé al Señor Jesús y Él me habló,|o
+44|redimirme a mi.|redimirme a mí.|r
+44|Tu cruz permíteme cargar”, hablé|“Tu cruz permíteme cargar”, hablé|r
+45|Esperamo0s|Esperamos|o
+46|Se estoy enfermo|Si estoy enfermo|o
+46|Que Dios invade mí|Que Dios invade mi|o
+47|Listos al llamar el Clarin.|Listos al llamar el clarín.|o
+49|Victoriosa Va La lglesia|Victoriosa Va La Iglesia|r
+50|Y asu patria|Y a su patria|r
+50|se pasc lista|se pase lista|r
+50|En qué muerte ya no habrá|En que muerte ya no habrá|o
+50|Y su gloria él Salvador|Y su gloria el Salvador|o
+51|Su gracia contorta mi ser|Su gracia conforta mi ser|r
+52|Y aquien salvó.|Y a quien salvó.|r
+52|Confar en él|Confiar en él|r
+53|Por mi clavadas|Por mí clavadas|o
+54|Llegaran los Santos|Llegarán los Santos|o
+54|Si, Jesús vendrá|Sí, Jesús vendrá|o
+55|Ula doctrina|La doctrina|r
+56|Que mi tiempo todo este|Que mi tiempo todo esté|o
+56|Toma tu mi amor|Toma tú mi amor|o
+58|El es tu amigo más fiel|Él es tu amigo más fiel|o
+58|(Coro: fia en Cristo ,etc)|(Coro: fía en Cristo, etc)|o
+59|cual fie luchador|cual fiel luchador|r
+59|contacto con él Salvador|contacto con el Salvador|o
+59|¿Quieres tu cantar|¿Quieres tú cantar|o
+59|¿Qué el Mundo a Cristo|¿Que el Mundo a Cristo|o
+60|Halle un buen amigo|Hallé un buen amigo|o
+60|Me guardo y hoy me guarda|Me guardó y hoy me guarda|o
+65|con Gran amo!|con Gran amor!|o
+67|Y vivirás allá con el|Y vivirás allá con él|o
+67|Mas ahora él Salvador|Mas ahora el Salvador|o
+68|Cruz por mi!|Cruz por mí!|r
+69|Fui ciego más hoy|Fui ciego mas hoy|o
+69|Su amor que me salvo.|Su amor que me salvó.|r
+69|Perdido y El me halló|Perdido y Él me halló|o
+72|Sólo así tu tendrás|Sólo así tú tendrás|o
+72|Sin rendimos|Sin rendirnos|r
+72|Y veras lo que es|Y verás lo que es|o
+74|purifico mi ser|purificó mi ser|o
+74|Con forme a mi ruego|Conforme a mi ruego|o
+74|el limpiará mi ser|él limpiará mi ser|o
+74|transformo mi ser|transformó mi ser|o
+75|Jesús ya escuche la voz|Jesús ya escuché la voz|o
+76|desprecié la cruz|desprecie la cruz|o
+76|Para mi tiene|Para mí tiene|r
+76|Pues en ella llevo el Cordero|Pues en ella llevó el Cordero|o
+76|trmunfante|triunfante|r
+77|Terminaran por siempre|Terminarán por siempre|o
+78|Allí quiero ir y con el morar|Allí quiero ir y con él morar|o
+78|cuan dulce es gozar|cuán dulce es gozar|o
+78|por su gran poder El me guardara|por su gran poder Él me guardará|o
+79|Yo vague en noche|Yo vagué en noche|o
+79|camine por senda|caminé por senda|o
+79|“Ven a mi, Jesús invita”|“Ven a mí, Jesús invita”|r
+81|a mi alma inundo|a mi alma inundó|o
+82|Ya mis maldades el perdonó|Ya mis maldades él perdonó|o
+82|perdido estas|perdido estás|o
+84|Y confiado se que|Y confiado sé que|o
+85|MI Vida Di Por Ti|Mi Vida Di Por Ti|o
+85|Mi sangre derrame|Mi sangre derramé|o
+85|Deje por rescatar|Dejé por rescatar|o
+85|¿Qué dejas tú por mi?|¿Qué dejas tú por mí?|r
+85|¿Qué sufres por mi?|¿Qué sufres por mí?|r
+86|¡Oh cuan sublime|¡Oh cuán sublime|o
+86|hijo prodigo|hijo pródigo|o
+86|a su redil me llevo.|a su redil me llevó.|o
+86|¡Cristo! ¡Cristo! tu eres|¡Cristo! ¡Cristo! tú eres|o
+86|veré tu fas.|veré tu faz.|o
+86|Resucito de la tumba|Resucitó de la tumba|o
+87|Su rostro hermoso brillara|Su rostro hermoso brillará|r
+88|Más yo sé que por fe|Mas yo sé que por fe|o
+88|Ya paso todo afán|Ya pasó todo afán|o
+88|más seguro estoy|mas seguro estoy|o
+89|El perdón alzad|El pendón alzad|o
+90|Say libre de pena|Soy libre de pena|r
+90|Su gozo el me hace|Su gozo él me hace|o
+90|Seguro se que la belleza|Seguro sé que la belleza|o
+90|Del gran Rey o voy a mirar|Del gran Rey yo voy a mirar|o
+90|Yo se que me espera|Yo sé que me espera|o
+91|y se salvo|y se salvó|o
+91|logre lavar|logré lavar|o
+91|¡Rauda! De puro amor!|¡Raudal de puro amor!|o
+92|¡Oh cuan maravilloso amor!|¡Oh cuán maravilloso amor!|o
+92|¡Oh cuan maravilloso amor|¡Oh cuán maravilloso amor|o
+92|U no me pide|Y no me pide|o
+93|mis culpas lamente|mis culpas lamenté|o
+93|de gozo me lleno|de gozo me llenó|o
+93|amantes cancelo|amantes canceló|o
+93|Del farde del pecado|Del fardo del pecado|o
+93|Mis culpas El llevo|Mis culpas Él llevó|o
+93|la paz que me otorgo|la paz que me otorgó|o
+94|insolable mar|insondable mar|o
+95|El Me Salvo|Él Me Salvó|o
+95|Clame con angustia|Clamé con angustia|o
+95|Dell suelo inmundo me levanto|Del suelo inmundo me levantó|o
+95|En una roca me afirmo|En una roca me afirmó|o
+95|Pues el con su gracia|Pues él con su gracia|o
+95|Mis labios alabaran|Mis labios alabarán|o
+96|me buscó y me salvo|me buscó y me salvó|o
+96|Jesús me hallo perdido|Jesús me halló perdido|o
+96|mi culpa borro.|mi culpa borró.|o
+96|más Cristo me Salvo|mas Cristo me Salvó|o
+96|grande Salvación e|grande Salvación|o
+96|El es mí fuerte|Él es mi fuerte|o
+97|Cristo Es Mio|Cristo Es Mío|o
+97|el me da la libertad|él me da la libertad|o
+98|que hayo en él|que hallo en él|o
+98|Más me ordena|Mas me ordena|o
+99|confiamos siempre en é|confiamos siempre en Él|o
+100|Son los Santos al estar|Con los Santos al estar|o
+100|Veremos cada a cara|Veremos cara a cara|o
+100|todo toso más allá|todo más allá|r
+100|entenderemos toso más allá|entenderemos todo más allá|o
+101|Ven a Él, ven a El|Ven a Él, ven a Él|o
+102|pasara veloz|pasará veloz|o
+102|Sé que durara|Sé que durará|o
+103|Has a un lado|Haz a un lado|o
+104|En tus brazos tú alma|En tus brazos tu alma|o
+105|Mas cual mi Cristo, más profunda|Más cual mi Cristo, más profunda|o
+106|El deposito|El depositó|o
+106|broto en raudal|brotó en raudal|o
+107|a tí?|a ti?|o
+108|¡Oh ben Salvador!|¡Oh buen Salvador!|o
+109|Mi Culpa El Llevo|Mi Culpa Él Llevó|o
+109|Mi culpa Él llevo, mi culpa Él llevo|Mi culpa Él llevó, mi culpa Él llevó|o
+109|Mi culpa el llevó|Mi culpa él llevó|o
+109|Porque él me salvo|Porque él me salvó|o
+109|en mí ser|en mi ser|o
+110|los celares matizados|los colores matizados|o
+110|* Ven a mí”|“Ven a mí”|r
+111|que grade es su amor|qué grande es su amor|o
+111|¡Que será al mirar|¡Qué será al mirar|o
+113|la última milla yo este|la última milla yo esté|o
+113|Más todo esto será|Mas todo esto será|o
+114|el bue Jesús|el buen Jesús|o
+115|de 1lusiones|de ilusiones|r
+115|Porque El es quien guía|Porque Él es quien guía|r
+116|Y por el serán vencidas|Y por él serán vencidas|o
+117|Tu que anuncias|Tú que anuncias|o
+117|Á los campos|A los campos|r
+117|Cuan hermosos son|Cuán hermosos son|o
+117|Del que pública la paz|Del que publica la paz|o
+117|Que te de su gracia y te de fortaleza|Que te dé su gracia y te dé fortaleza|o
+117|de Cristo, él Salvador|de Cristo, el Salvador|o
+118|Por el por capitán|Por él por capitán|o
+118|Más Cristo es sin igual|Mas Cristo es sin igual|o
+118|Las fuerzas son de el|Las fuerzas son de él|o
+119|en ella encontraran|en ella encontrarán|o
+120|Tras este mundo miró al cielo|Tras este mundo miro al cielo|o
+121|para mi será|para mí será|o
+121|a su alfoli|a su alfolí|o
+122|milagros hacia|milagros hacía|o
+122|su vida restauro|su vida restauró|o
+122|el féretro llego|el féretro llegó|o
+122|A Nain Jesús|A Naín Jesús|o
+123|Si enfermo estoy a El yo voy|Si enfermo estoy a Él yo voy|o
+123|El me quita el dolor|Él me quita el dolor|o
+124|Si tu resuelto estas|Si tú resuelto estás|o
+125|Se valiente que contigo|Sé valiente que contigo|o
+125|Sia los dioses|Si a los dioses|r
+125|Más oíd lo que nos dice él Salvador|Mas oíd lo que nos dice el Salvador|o
+126|en su vida obro|en su vida obró|o
+126|a nadie desprecio|a nadie despreció|o
+126|Más no quiso oír|Mas no quiso oír|o
+127|a ti clame y me sanaste|a ti clamé y me sanaste|o
+127|disteme vida|dísteme vida|o
+127|Y a ti clame con|Y a ti clamé con|o
+127|a ti suplicare|a ti suplicaré|o
+127|mi alma este|mi alma esté|o
+128|Mi Madre Oraba Por Mi|Mi Madre Oraba Por Mí|o
+128|su voz, más ella|su voz, mas ella|o
+128|Mi madre lloraba por mi porque|Mi madre lloraba por mí porque|r
+128|no 1ba al altar|no iba al altar|r
+128|más ella lloraba|mas ella lloraba|o
+129|Él que oye su palabra|El que oye su palabra|o
+131|¡Por qué te abates?,|¿Por qué te abates?,|r
+131|¿Por qué te abates”,|¿Por qué te abates?,|r
+131|pasaron sobre mi.|pasaron sobre mí.|r
+131|¡Por la opresión de mi?|¿Por la opresión de mí?|r
+132|por mi él vertió|por mí él vertió|r
+132|en al calvario|en el calvario|o
+133|¡Es tu vida amarga|¿Es tu vida amarga|r
+136|Pon tu espíritu en mi.|Pon tu espíritu en mí.|r
+137|no puede nada contra mi,|no puede nada contra mí,|r
+140|me banticé|me bauticé|r
+140|¡Oh, que bello|¡Oh, qué bello|o
+142|Amnhelante|Anhelante|r
+142|Nos VETCITOS, NOS YETEMOS|Nos veremos, nos veremos|r
+142|al rió cristalino|al río cristalino|o
+143|siento en mi.|siento en mí.|r
+144|para mi dará|para mí dará|r
+144|sólo moche obscura|sólo noche obscura|r
+144|estay confiando|estoy confiando|r
+147|cual escogerás|cuál escogerás|o
+148|En otro tempo|En otro tiempo|r
+148|avergiienzo|avergüenzo|r
+148|a mi me iba a hablar|a mí me iba a hablar|o
+148|El con paciencia me hacia|Él con paciencia me hacía|o
+148|Esto si digo|Esto sí digo|o
+148|se lc cumplió|se le cumplió|r
+150|dulce es para mi,|dulce es para mí,|r
+150|la tiema mano|la tierna mano|r
+150|Que Jesús por mi vendrá|Que Jesús por mí vendrá|r
+151|Remará el Anticristo|Reinará el Anticristo|o
+152|Para mi, ¡es imposible!|Para mí, ¡es imposible!|r
+152|en gloria remarás|en gloria reinarás|o
+153|trono y corona por mi,|trono y corona por mí,|r
+153|Más humilde viniste|Mas humilde viniste|o
+153|Más con odio|Mas con odio|o
+153|las zorros|los zorros|o
+153|dirá: "ven a mi,|dirá: "ven a mí,|o
+154|en sus files|en sus filas|o
+154|infamados de valor|inflamados de valor|o
+154|Con él ala batalla|Con él a la batalla|r
+156|Sí Cristo me guía|Si Cristo me guía|o
+157|Caántale|Cántale|r
+157|Nuestro ojos|Nuestros ojos|o
+159|Cuan dulce es tener|Cuán dulce es tener|o
+159|Más en las riberas|Mas en las riberas|o
+160|llegó a mi y vine a ti|llegó a mí y vine a ti|r
+161|LOOR A TI MI DIOS|Loor A Ti Mi Dios|o
+161|Loora ti|Loor a ti|r
+165|Cuándo él vino|Cuando él vino|o
+166|amante cuido|amante cuidó|o
+171|Cuan Grande Es Él|Cuán Grande Es Él|o
+171|Cuan grande es él, cuan grande es él|Cuán grande es él, cuán grande es él|o
+172|Sobre MÍ|Sobre Mí|r
+172|en mí alma|en mi alma|o
+172|Que respuesta daré|Qué respuesta daré|o
+172|Si el pregunta que hiciste|Si él pregunta qué hiciste|o
+173|Ella a disipado|Ella ha disipado|o
+175|Say el Alfa|Soy el Alfa|r
+175|Tu no debes|Tú no debes|o
+176|su puedes creer|si puedes creer|o
+177|Tu me encontraste a mi|Tú me encontraste a mí|o
+177|me diario caminar|mi diario caminar|o
+177|Y cambio mi destino por|Y cambió mi destino por|o
+178|enel libro|en el libro|r
+179|me dió de vida|me dio de vida|o
+182|a nuestro paz|a nuestra paz|o
+182|calma llegara|calma llegará|r
+182|Que importa que|Qué importa que|o
+185|nombre dada a los|nombre dado a los|o
+189|Que gozo siento|Qué gozo siento|o
+189|con el estar|con él estar|o
+190|Que Bella Historia|Qué Bella Historia|o
+190|Que bella historia|Qué bella historia|o
+190|cuanto le amo|cuánto le amo|o
+190|Cuan admirable|Cuán admirable|o
+190|Que gran misterio|Qué gran misterio|o
+190|se encamnó|se encarnó|r
+190|cuan feliz|cuán feliz|o
+192|¡Oh?, pan|¡Oh!, pan|o
+192|viva te;|viva fe;|o
+192|Se tú mi pan|Sé tú mi pan|o
+193|que dulces es cantar|qué dulce es cantar|o
+193|Se conmigo|Sé conmigo|o
+193|Sin castor vives|Sin pastor vives|o
+194|los huestes|las huestes|o
+195|Comunión en mi tendrás|Comunión en mí tendrás|r
+195|de me cuerpo|de mi cuerpo|o
+196|gravada|grabada|o
+196|/Mndeleble|//Indeleble|r
+197|ala verdad|a la verdad|r
+197|Laos que con engaño|Los que con engaño|r
+197|no escaparan|no escaparán|o
+197|munca vencidos|nunca vencidos|r
+197|Por que obran|Porque obran|o
+198|Arepentidos|Arrepentidos|r
+198|sc da cuenta|se da cuenta|r
+198|El nos tendrá|Él nos tendrá|o
+200|hecho came|hecho carne|r
+200|El es el mismo|Él es el mismo|o
+200|El es la vida|Él es la vida|o
+200|El es el verbo|Él es el verbo|o
+200|El fue el que hizo|Él fue el que hizo|o
+202|Sí en tu jornada|Si en tu jornada|o
+204|nuestra came|nuestra carne|r
+204|Por merecemos|Por merecernos|o
+205|tan solo yo quede|tan solo yo quedé|o
+C1|reinara...|reinará...|o
+C1|Me postrare y adorare|Me postraré y adoraré|o
+C1|Que tú reino|Que tu reino|o
+C1|declara tú poder|declara tu poder|o
+C2|¡Gritare! Y conquistare|¡Gritaré! Y conquistaré|o
+C4|Quien Quien|Quién, Quién|o
+C4|//Quien, quien quien|//Quién, quién, quién|o
+C4|Otrán las naciones|Oirán las naciones|r
+C4|Temblaran cuando|Temblarán cuando|o
+C4|Quien, quien como|Quién, quién como|o
+C5|Cantare al Señor|Cantaré al Señor|o
+C5|le exaltare//|le exaltaré//|r
+C6|fu presencia|tu presencia|r
+C12|entrego en mis manos|entregó en mis manos|o
+C14|el me ungió|él me ungió|o
+C16|Como la águilas|Como las águilas|o
+C16|no se cansaran|no se cansarán|o
+C16|no se fatigaran|no se fatigarán|o
+C17|lIsrael|Israel|r
+C17|Él esel|Él es el|r
+C17|sordos otrán|sordos oirán|r
+C18|es m Rey|es mi Rey|r
+C19|Hay una fuente en mi|Hay una fuente en mí|r
+C19|un rio de|un río de|o
+C21|Pon en mi tu corazón|Pon en mí tu corazón|r
+C21|todo lo hay dentro|todo lo que hay dentro|o
+C22|Cuan Bello|Cuán Bello|o
+C22|Cuan bello|Cuán bello|o
+C22|Cuan hermoso|Cuán hermoso|o
+C23|Jehovaá|Jehová|r
+C23|Si no a de Dios|Sino la de Dios|o
+C23|si no la de Dios|sino la de Dios|o
+44|a quien por mi|a quien por mí|r
+56|Toma si, mi corazón|Toma sí, mi corazón|o
+60|ha hecho para mi.|ha hecho para mí.|r
+62|¡Oh si yo quiero|¡Oh sí yo quiero|o
+62|¡Oh, si yo quiero|¡Oh, sí yo quiero|o
+71|Si, de todo corazón|Sí, de todo corazón|o
+79|Y yo sé, si, yo sé|Y yo sé, sí, yo sé|o
+87|Muy pronto si,|Muy pronto sí,|o
+88|vinieron contra mi|vinieron contra mí|r
+91|Si, salvo soy, si, salvo soy|Sí, salvo soy, sí, salvo soy|o
+93|Por mi el Santo Cordero|Por mí el Santo Cordero|o
+95|vertida por mi|vertida por mí|r
+105|imploro limpies si|imploro limpies sí|o
+184|Si, demuestra|Sí, demuestra|r
+201|nos guía, si, es|nos guía, sí, es|o
+144|pérdida seria a mi!|pérdida sería a mí!|r
+144|¿Qué seria morar|¿Qué sería morar|o
+41|la crucifixión; €|la crucifixión; e|r
+41|la crucifixión; e|la crucifixión;|o
+64|Ministros y 1 congregación|Ministros y l congregación|r
+64|Ministros y l congregación|Ministros y la congregación|o
+95|Esta listo a damos|Esta listo a darnos|r
+95|Esta listo a darnos|Está listo a darnos|o
+107|esmi Rey|es m i Rey|r
+107|es m i Rey|es mi Rey|o
+112|trmunfantes a reino|triunfantes a reino|r
+112|triunfantes a reino|triunfantes al reino|o
+146|¡e has dado|;e has dado|r
+146|;e has dado|¡Me has dado|o
+150|acordará de mi.|acordará de mí.|r
+150|El se acordará|Él se acordará|o
+172|Señor sobre mi.|Señor sobre mí.|r
+172|Por tu mano Señor|Pon tu mano Señor|o
+42|Vena Él, ven a El|Ven a Él, ven a El|r
+42|Ven a Él, ven a El|Ven a Él, ven a Él|o
+101|Vena El, vena El|Ven a Él, ven a El|r
+122|El clamo con toda|Él clamo con toda|r
+122|clamo con toda|clamó con toda|o
+20|a su lelestia se llevará|a su Iglesia se llevará|r
+C20|El me levantará|Él me levantará|o
+43|De retaguardia tra la gloria|De retaguardia ira la gloria|r
