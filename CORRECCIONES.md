@@ -13,6 +13,10 @@ Si querés que alguno vuelva a como estaba, decime el número del himno y la lí
 
 **Lo que NO se tocó:** las divisiones (estrofas I, II, III..., CORO), el orden de las líneas, las mayúsculas (el PDF a veces pone mayúscula a mitad de frase, se dejó igual) y las palabras que podrían ser intencionales.
 
+## Mayúsculas de respeto
+
+En toda la app se escribieron con mayúscula inicial las palabras que se refieren a Dios: Él, Señor, Dios, Cristo, Espíritu Santo, Padre, Hijo, Salvador, Redentor, Cordero, Rey, Pastor, Maestro, Consolador, Creador (252 líneas; el detalle está en `himnario-app/datos/mayusculas_de_respeto.json`). Cuando se refiere a una persona y no a Dios (p. ej. «el rey Herodes», «el pastor» de la iglesia) se dejó en minúscula. Estos cambios no están en la lista de abajo.
+
 ## Frases dudosas que dejé igual (revisalas vos)
 
 Estas líneas están así en el PDF. Parecen errores, pero no estoy seguro de cuál es la palabra correcta, así que no las cambié:
@@ -28,6 +32,7 @@ Estas líneas están así en el PDF. Parecen errores, pero no estoy seguro de cu
 | 58 | Estrofa III | Tiene solo 3 líneas (le falta la 4.ª, probablemente «Sigue a Cristo el Señor»). |
 | 75 | Estrofa I | Tiene solo 3 líneas. |
 | 100 | Estrofa IV | Tiene solo 3 líneas (falta «Más lo entenderemos todo más allá»; el himno 99 es casi igual). |
+| 109 | Cansado y triste vine a él Salvador | ¿«vine al Salvador»? |
 | 115 | Quiere librarnos si ha | La línea parece incompleta. |
 | 116 | Hermanos perseveremos y remos sin cesar | ¿«y oremos»? |
 | 123 | Yo espero yo ofender jamás a Rey | ¿«No espero yo ofender jamás a mi Rey»? (así dice el resto del himno) |
